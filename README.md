@@ -1,3 +1,5 @@
+
+
 # Python Under the Microscope: A Comparative Energy Analysis of Execution Methods
 
 Welcome to Python Energy Microscope. This repository contains source code, benchmarks, and energy profiling tools for our research study: **"Python Under the Microscope: A Comparative Energy Analysis of Execution Methods."**
@@ -121,7 +123,7 @@ This was the **lowest score**, confirming `ctypes` as the greenest Python method
 ## Getting Started
 
 ```bash
-git clone [https://github.com/FatinShadab/python-energy-microscope.git](https://github.com/FatinShadab/python-energy-microscope.git)
+git clone https://github.com/FatinShadab/python-energy-microscope.git
 cd python-energy-microscope
 python3 run_benchmarks.py
 ```
